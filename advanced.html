@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Advanced Search</title>
+    <meta name="viewport" content="width = device-width, initial-scale = 1.0" />
+    <link rel="stylesheet" href="ad.css" />
+  </head>
+
+  <body>
+    <a href="index.html" class="go"><h2>Google</h2></a>
+    <h3 class="ad">Advanced Search</h3>
+
+    <div class="box">
+      <a href="index.html">Google - Search</a>
+      <a href="image.html">Image - Serach</a>
+    </div>
+
+    <hr class="line" />
+
+    <h3 class="find">Find pages with...</h3>
+
+    <div class="pages">
+      <label for="all">all these words: </label>
+      <input id="all" type="text" />
+
+      <label for="this">this exact word or phrase: </label>
+      <input id="this" type="text" />
+
+      <label for="any">any of these words: </label>
+      <input id="any" type="text" />
+
+      <label for="none">none of these words: </label>
+      <input id="none" type="text" />
+
+      <label class="number" for="nums">numbers ranging from:</label>
+      <div class="place">
+        <input id="nums" type="number" />
+        <span style="align-self: center">to</span>
+        <input id="nums1" type="number" />
+      </div>
+    </div>
+
+    <hr class="line" />
+
+    <div>
+      <h3 class="find">Then narrow your results by...</h3>
+
+      <div class="pages">
+        <label for="lang">language:</label>
+        <select id="lang">
+          <option selected>any language</option>
+          <option>Arabic</option>
+          <option>Chinese</option>
+          <option>English</option>
+          <option>French</option>
+          <option>German</option>
+        </select>
+
+        <label for="region">region:</label>
+        <select id="region">
+          <option selected>any region</option>
+          <option>Ethiopia</option>
+          <option>Erithrea</option>
+          <option>Nigeria</option>
+          <option>Kenya</option>
+          <option>Sudan</option>
+        </select>
+
+        <label for="last">last update:</label>
+        <select id="last">
+          <option selected>any time</option>
+          <option>past 24 hrs</option>
+          <option>past week</option>
+          <option>past month</option>
+          <option>past year</option>
+        </select>
+        <label for="site">site or domain:</label>
+        <input id="site" type="text" />
+        <label for="terms">terms appearing:</label>
+        <select id="terms">
+          <option selected>anywhere in the page</option>
+          <option>in the title of the page</option>
+          <option>in the text of the page</option>
+          <option>in the URL of the page</option>
+          <option>in links to the page</option>
+        </select>
+        <label for="file">file type:</label>
+        <select id="file">
+          <option selected>any format</option>
+          <option>Adobe Acrobat PDF(.pdf)</option>
+          <option>Microsoft Word(.doc)</option>
+          <option>Microsoft Excel(.xls)</option>
+          <option>Adobe Postscripts(.ps)</option>
+        </select>
+        <label for="usage">usage rights: </label>
+        <select id="usage">
+          <option selected>not filtered by licence</option>
+          <option>free to use or share</option>
+          <option>free to use or share, even commercially</option>
+          <option>free to use share or modify</option>
+          <option>free to use, share of modify, even commercially</option>
+        </select>
+      </div>
+      <input class="adv" type="submit" value="Advanced Search" />
+    </div>
+
+
+    <hr class="line" />
+
+    <h3>You can also...</h3>
+  </body>
+</html>

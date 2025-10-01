@@ -1,0 +1,83 @@
+body{
+    background-color: rgb(34, 34, 34)
+    ;
+}
+.main{
+    justify-items: center;
+    align-items: center;
+}
+
+.head {
+    color: white;
+    font-size:100px;
+    font-family: Arial, sans-serif;
+    font-weight: 550;
+}
+.link{
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    padding: 10px;
+}
+
+.link a {
+    padding: 10px;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    transition: text-decoration 0.3s ease;
+}
+
+.link a:hover{
+    text-decoration: underline;
+}
+
+.box{
+    margin: 10px;
+    width:600px;
+    padding: 15px;
+    border-radius:50px;
+    background-color: rgb(75, 75, 75);
+    color:rgb(228, 227, 227);
+    border: 0cap;
+}
+
+.b1{
+    margin-top: 25px;
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin-left:170px;
+    background-color: rgb(63, 63, 63);
+    color: rgb(192, 191, 191);
+    border: none;
+    font-weight: bold;
+}
+
+.b2{
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin-left:10px;
+    background-color: rgb(63, 63, 63);
+    color: rgb(192, 191, 191);
+    border: none;
+    font-weight: bold;
+}
+
+.text{
+    margin-top: 50px;
+    color: rgb(192, 191, 191);
+    padding: 10px;
+}
+
+.text a {
+    text-decoration: none;
+    color: rgb(102, 166, 191);
+    padding: 2px;
+    transition: text-decoration 0.3s ease;
+}
+
+.text a:hover{
+    text-decoration: underline;
+}

@@ -1,0 +1,53 @@
+<style>
+.form-container {
+  display: grid;
+  grid-template-columns: 200px 1fr; /* fixed label, flexible input */
+  gap: 10px 20px; /* row-gap and column-gap */
+  max-width: 600px;
+  margin: auto;
+  color: white;
+  background-color: #222; /* dark background like your screenshot */
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.form-container label {
+  align-self: center;
+  text-align: right;
+}
+
+.form-container input {
+  width: 100%;
+  padding: 5px;
+  border: 1px solid #aaa;
+  background-color: #333;
+  color: white;
+}
+
+.range-inputs {
+  display: flex;
+  gap: 10px;
+}
+</style>
+
+<div class="form-container">
+  <label for="all">all these words:</label>
+  <input id="all" type="text">
+
+  <label for="exact">this exact word or phrase:</label>
+  <input id="exact" type="text">
+
+  <label for="any">any of these words:</label>
+  <input id="any" type="text">
+
+  <label for="none">none of these words:</label>
+  <input id="none" type="text">
+
+  <label for="range1">numbers ranging from:</label>
+  <div class="range-inputs">
+    <input id="range1" type="text">
+    <span style="align-self: center;">to</span>
+    <input id="range2" type="text">
+  </div>
+</div>
+ 
